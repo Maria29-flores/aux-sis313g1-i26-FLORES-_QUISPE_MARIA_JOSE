@@ -1,0 +1,2 @@
+# aux-sis313g1-i26-FLORES-_QUISPE_MARIA_JOSE
+Práctica1
